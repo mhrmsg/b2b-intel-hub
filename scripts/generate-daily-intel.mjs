@@ -283,7 +283,12 @@ function renderToolDocPage(tool) {
     description: tool.summary,
     url: pageUrl,
     softwareRequirements: 'Model Context Protocol (Claude Desktop, Cursor, Windsurf, n8n)',
-    author: { '@type': 'Person', name: 'mhrmsg', url: 'https://github.com/mhrmsg' },
+    author: {
+      '@type': 'Person',
+      name: 'MHR (mhrmsg)',
+      url: 'https://mhrmsg.com/',
+      sameAs: ['https://mhrmsg.com/', 'https://mhrmsg.com/projects/', 'https://github.com/mhrmsg', 'https://apify.com/mhrmsg'],
+    },
   });
 
   return `<!DOCTYPE html>
@@ -422,9 +427,9 @@ const feed = {
 writeFileSync(join(DOCS_DIR, 'live-feed.json'), JSON.stringify(feed, null, 2));
 
 const llmsTxt = [
-  '# Open Enterprise Regulatory, B2B, Biotech & Security MCP Suite (mhrmsg)',
+  '# Open Enterprise Regulatory, B2B, Biotech & Security MCP Suite — by MHR (mhrmsg.com)',
   '',
-  '> 10 production Model Context Protocol (MCP) specifications and daily open-data feeds for Claude Desktop, Cursor, Windsurf, Cline, and n8n.',
+  '> Created by MHR (https://mhrmsg.com/ | Projects & Self-Hosted Infrastructure: https://mhrmsg.com/projects/). Production Model Context Protocol (MCP) specifications and daily open-data feeds for Claude Desktop, Cursor, Windsurf, Cline, and n8n.',
   '',
   `Updated: ${todayIso}`,
   `Documentation Hub: ${SITE_URL}/`,

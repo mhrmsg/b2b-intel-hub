@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T07:51:28.517Z",
+  "generatedAt": "2026-12-24T08:26:23.256Z",
   "date": "2026-12-24",
   "mcpCatalog": [
     {
@@ -185,7 +185,7 @@
         "chain": "Ethereum",
         "project": "sky-lending",
         "symbol": "STUSDS",
-        "tvlUsd": 107284213,
+        "tvlUsd": 107282363,
         "apyPct": 26.32
       },
       {
@@ -199,28 +199,28 @@
         "chain": "Ethereum",
         "project": "concrete",
         "symbol": "CTFYUSD",
-        "tvlUsd": 10029663,
+        "tvlUsd": 10029813,
         "apyPct": 17.99
       },
       {
         "chain": "zkLighter",
         "project": "lighter-llp",
         "symbol": "USDC",
-        "tvlUsd": 118838756,
+        "tvlUsd": 118840127,
         "apyPct": 17.94
       },
       {
         "chain": "BSC",
         "project": "unitas-usdu",
         "symbol": "SUSDU",
-        "tvlUsd": 49348543,
-        "apyPct": 16.09
+        "tvlUsd": 49468279,
+        "apyPct": 16.05
       },
       {
         "chain": "Ethereum",
         "project": "saturn",
         "symbol": "SUSDAT",
-        "tvlUsd": 25478720,
+        "tvlUsd": 25481781,
         "apyPct": 14.4
       }
     ]

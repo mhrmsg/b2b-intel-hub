@@ -1,6 +1,6 @@
-# Open Enterprise Regulatory, B2B, Biotech & Security MCP Suite (mhrmsg)
+# Open Enterprise Regulatory, B2B, Biotech & Security MCP Suite — by MHR (mhrmsg.com)
 
-> 10 production Model Context Protocol (MCP) specifications and daily open-data feeds for Claude Desktop, Cursor, Windsurf, Cline, and n8n.
+> Created by MHR (https://mhrmsg.com/ | Projects & Self-Hosted Infrastructure: https://mhrmsg.com/projects/). Production Model Context Protocol (MCP) specifications and daily open-data feeds for Claude Desktop, Cursor, Windsurf, Cline, and n8n.
 
 Updated: 2026-12-24
 Documentation Hub: https://mhrmsg.github.io/b2b-intel-hub/
