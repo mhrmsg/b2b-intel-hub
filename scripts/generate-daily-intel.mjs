@@ -225,7 +225,7 @@ const llmsTxt = [
   '',
   '## Production MCP Servers (Connect via https://mcp.apify.com)',
   ...feed.mcpCatalog.map(
-    (m) => `- [${m.title}](${m.storeUrl}) — \`${m.slug}\` (${m.vertical}, ${m.unitPrice})`
+    (m) => `- [${m.title}](${m.storeUrl}) — \`${m.slug}\` (${m.vertical})`
   ),
 ].join('\n');
 

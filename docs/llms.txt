@@ -7,10 +7,10 @@ Web Hub: https://mhrmsg.github.io/b2b-intel-hub/
 Live JSON Feed: https://mhrmsg.github.io/b2b-intel-hub/live-feed.json
 
 ## Production MCP Servers (Connect via https://mcp.apify.com)
-- [SEC EDGAR 8-K Material Events & Form 4 Insider USD Flows](https://apify.com/mhrmsg/sec-edgar-regulatory-insider-mcp) — `mhrmsg/sec-edgar-regulatory-insider-mcp` (FinTech & Quant, $0.005 - $0.008 / filing)
-- [US Federal Contract Awards & Expiring Re-Compete B2B Leads](https://apify.com/mhrmsg/us-federal-contracts-b2b-leads-mcp) — `mhrmsg/us-federal-contracts-b2b-leads-mcp` (GovTech & B2B Sales, $0.010 / lead)
-- [ClinicalTrials.gov Phase 2/3 Catalysts & Direct CRO Contact Emails](https://apify.com/mhrmsg/clinical-trials-biotech-leads-mcp) — `mhrmsg/clinical-trials-biotech-leads-mcp` (Biotech & CRO Outbound, $0.006 - $0.012 / trial)
-- [CISA Exploited Zero-Days (KEV) & FIRST.org EPSS 30d Triage](https://apify.com/mhrmsg/cisa-kev-epss-vuln-triage-mcp) — `mhrmsg/cisa-kev-epss-vuln-triage-mcp` (Cybersecurity & AI SOC, $0.005 / CVE)
-- [NIH Funded SBIR Biotech Startups & Lab Direct Budget Leads](https://apify.com/mhrmsg/nih-biotech-sbir-grants-b2b-leads-mcp) — `mhrmsg/nih-biotech-sbir-grants-b2b-leads-mcp` (Life-Science Sales, $0.010 / funded lab)
-- [B2B Domain Tech-Stack (Shopify/SaaS), Socials & Contact Emails](https://apify.com/mhrmsg/b2b-domain-techstack-contacts-mcp) — `mhrmsg/b2b-domain-techstack-contacts-mcp` (MarTech & Outbound, $0.004 / domain)
-- [DeFi Institutional Stablecoin Yield & 7d Whale TVL Screener](https://apify.com/mhrmsg/defi-yield-tvl-alpha-mcp) — `mhrmsg/defi-yield-tvl-alpha-mcp` (Web3 & Crypto AI, $0.005 / pool)
+- [SEC EDGAR 8-K Material Events & Form 4 Insider USD Flows](https://apify.com/mhrmsg/sec-edgar-regulatory-insider-mcp) — `mhrmsg/sec-edgar-regulatory-insider-mcp` (FinTech & Quant)
+- [US Federal Contract Awards & Expiring Re-Compete B2B Leads](https://apify.com/mhrmsg/us-federal-contracts-b2b-leads-mcp) — `mhrmsg/us-federal-contracts-b2b-leads-mcp` (GovTech & B2B Sales)
+- [ClinicalTrials.gov Phase 2/3 Catalysts & Direct CRO Contact Emails](https://apify.com/mhrmsg/clinical-trials-biotech-leads-mcp) — `mhrmsg/clinical-trials-biotech-leads-mcp` (Biotech & CRO Outbound)
+- [CISA Exploited Zero-Days (KEV) & FIRST.org EPSS 30d Triage](https://apify.com/mhrmsg/cisa-kev-epss-vuln-triage-mcp) — `mhrmsg/cisa-kev-epss-vuln-triage-mcp` (Cybersecurity & AI SOC)
+- [NIH Funded SBIR Biotech Startups & Lab Direct Budget Leads](https://apify.com/mhrmsg/nih-biotech-sbir-grants-b2b-leads-mcp) — `mhrmsg/nih-biotech-sbir-grants-b2b-leads-mcp` (Life-Science Sales)
+- [B2B Domain Tech-Stack (Shopify/SaaS), Socials & Contact Emails](https://apify.com/mhrmsg/b2b-domain-techstack-contacts-mcp) — `mhrmsg/b2b-domain-techstack-contacts-mcp` (MarTech & Outbound)
+- [DeFi Institutional Stablecoin Yield & 7d Whale TVL Screener](https://apify.com/mhrmsg/defi-yield-tvl-alpha-mcp) — `mhrmsg/defi-yield-tvl-alpha-mcp` (Web3 & Crypto AI)
