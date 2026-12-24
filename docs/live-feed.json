@@ -1,0 +1,208 @@
+{
+  "generatedAt": "2026-12-24T07:22:12.136Z",
+  "date": "2026-12-24",
+  "mcpCatalog": [
+    {
+      "slug": "mhrmsg/sec-edgar-regulatory-insider-mcp",
+      "title": "SEC EDGAR 8-K Material Events & Form 4 Insider USD Flows",
+      "vertical": "FinTech & Quant",
+      "storeUrl": "https://apify.com/mhrmsg/sec-edgar-regulatory-insider-mcp",
+      "unitPrice": "$0.005 - $0.008 / filing"
+    },
+    {
+      "slug": "mhrmsg/us-federal-contracts-b2b-leads-mcp",
+      "title": "US Federal Contract Awards & Expiring Re-Compete B2B Leads",
+      "vertical": "GovTech & B2B Sales",
+      "storeUrl": "https://apify.com/mhrmsg/us-federal-contracts-b2b-leads-mcp",
+      "unitPrice": "$0.010 / lead"
+    },
+    {
+      "slug": "mhrmsg/clinical-trials-biotech-leads-mcp",
+      "title": "ClinicalTrials.gov Phase 2/3 Catalysts & Direct CRO Contact Emails",
+      "vertical": "Biotech & CRO Outbound",
+      "storeUrl": "https://apify.com/mhrmsg/clinical-trials-biotech-leads-mcp",
+      "unitPrice": "$0.006 - $0.012 / trial"
+    },
+    {
+      "slug": "mhrmsg/cisa-kev-epss-vuln-triage-mcp",
+      "title": "CISA Exploited Zero-Days (KEV) & FIRST.org EPSS 30d Triage",
+      "vertical": "Cybersecurity & AI SOC",
+      "storeUrl": "https://apify.com/mhrmsg/cisa-kev-epss-vuln-triage-mcp",
+      "unitPrice": "$0.005 / CVE"
+    },
+    {
+      "slug": "mhrmsg/nih-biotech-sbir-grants-b2b-leads-mcp",
+      "title": "NIH Funded SBIR Biotech Startups & Lab Direct Budget Leads",
+      "vertical": "Life-Science Sales",
+      "storeUrl": "https://apify.com/mhrmsg/nih-biotech-sbir-grants-b2b-leads-mcp",
+      "unitPrice": "$0.010 / funded lab"
+    },
+    {
+      "slug": "mhrmsg/b2b-domain-techstack-contacts-mcp",
+      "title": "B2B Domain Tech-Stack (Shopify/SaaS), Socials & Contact Emails",
+      "vertical": "MarTech & Outbound",
+      "storeUrl": "https://apify.com/mhrmsg/b2b-domain-techstack-contacts-mcp",
+      "unitPrice": "$0.004 / domain"
+    },
+    {
+      "slug": "mhrmsg/defi-yield-tvl-alpha-mcp",
+      "title": "DeFi Institutional Stablecoin Yield & 7d Whale TVL Screener",
+      "vertical": "Web3 & Crypto AI",
+      "storeUrl": "https://apify.com/mhrmsg/defi-yield-tvl-alpha-mcp",
+      "unitPrice": "$0.005 / pool"
+    }
+  ],
+  "snapshots": {
+    "cisa": [
+      {
+        "cveId": "CVE-2026-156442",
+        "vendor": "Quantum",
+        "product": "CatDV",
+        "dateAdded": "2026-12-23",
+        "dueDate": "2026-12-26",
+        "ransomware": "Unknown",
+        "epssPct": 0.46
+      },
+      {
+        "cveId": "CVE-2026-156441",
+        "vendor": "Quantum",
+        "product": "CatDV",
+        "dateAdded": "2026-12-23",
+        "dueDate": "2026-12-26",
+        "ransomware": "Unknown",
+        "epssPct": 0.82
+      },
+      {
+        "cveId": "CVE-2026-125615",
+        "vendor": "Six Apart",
+        "product": "Movable Type",
+        "dateAdded": "2026-12-23",
+        "dueDate": "2026-12-26",
+        "ransomware": "Unknown",
+        "epssPct": 26.41
+      },
+      {
+        "cveId": "CVE-2026-144980",
+        "vendor": "Six Apart",
+        "product": "Movable Type",
+        "dateAdded": "2026-12-23",
+        "dueDate": "2026-12-26",
+        "ransomware": "Unknown",
+        "epssPct": 0.76
+      },
+      {
+        "cveId": "CVE-2026-138442",
+        "vendor": "ServiceNow",
+        "product": "ServiceNow AI Platform",
+        "dateAdded": "2026-12-22",
+        "dueDate": "2026-12-25",
+        "ransomware": "Unknown",
+        "epssPct": 2.84
+      },
+      {
+        "cveId": "CVE-2026-145459",
+        "vendor": "Apple",
+        "product": "iOS and iPadOS",
+        "dateAdded": "2026-12-22",
+        "dueDate": "2026-12-25",
+        "ransomware": "Unknown",
+        "epssPct": 0.57
+      }
+    ],
+    "govContracts": [
+      {
+        "awardId": "36C10B24F0281",
+        "recipient": "DELOITTE & TOUCHE LLP",
+        "agency": "Department of Veterans Affairs",
+        "amountUsd": 104626598.48,
+        "endDate": "2029-09-24",
+        "scope": "CYBERSECURITY TRANSFORMATION PROGRAM"
+      },
+      {
+        "awardId": "89233125FNA000176",
+        "recipient": "ACCENTURE FEDERAL SERVICES LLC",
+        "agency": "Department of Energy",
+        "amountUsd": 95153756.65,
+        "endDate": "2027-01-22",
+        "scope": "THE NNSA OCIO IS IN NEED OF IT OPERATIONS TO INCLUDE: SERVICE OPERATIONS AND MANAGEMENT SERVICES, PATCH MANAGEMENT, HOSTING AND CLOUD SERVIC"
+      },
+      {
+        "awardId": "89303024FIM000144",
+        "recipient": "ACCENTURE FEDERAL SERVICES LLC",
+        "agency": "Department of Energy",
+        "amountUsd": 92257091.25,
+        "endDate": "2026-12-28",
+        "scope": "CBOSS BPA TASK ORDER FOR IM-30 CYBERSECURITY STRATEGY, POLICY, OPERATIONS, ENGINEERING, AND PROGRAM MANAGEMENT FOR THE U.S. DEPARTMENT OF EN"
+      },
+      {
+        "awardId": "47QFCA26F0024",
+        "recipient": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
+        "agency": "General Services Administration",
+        "amountUsd": 90724827,
+        "endDate": "2027-06-30",
+        "scope": "ENTERPRISE NETWORK OPERATIONS AND CYBERSECURITY SUPPORT ENOCS"
+      },
+      {
+        "awardId": "91003121F0328",
+        "recipient": "SKYEPOINT DECISIONS, INC.",
+        "agency": "Department of Education",
+        "amountUsd": 79076095.33,
+        "endDate": "2027-05-05",
+        "scope": "THE PURPOSE OF THIS CALL ORDER IS TO PROVIDE THE DEPARTMENT OF EDUCATION (DOED) FEDERAL STUDENT AID (FSA) WITH CYBERSECURITY RISK MANAGEMENT"
+      },
+      {
+        "awardId": "47QFCA26F0023",
+        "recipient": "ACCENTURE FEDERAL SERVICES LLC",
+        "agency": "General Services Administration",
+        "amountUsd": 59694523,
+        "endDate": "2027-07-27",
+        "scope": "THIS AWARD IS IN SUPPORT OF THE CHIEF DATA ARTIFICIAL INTELLIGENCE OFFICE CDAO WAR DATA PLATFORM WDP CORE INTEGRATION CI"
+      }
+    ],
+    "defiPools": [
+      {
+        "chain": "Ethereum",
+        "project": "sky-lending",
+        "symbol": "STUSDS",
+        "tvlUsd": 107284213,
+        "apyPct": 26.32
+      },
+      {
+        "chain": "Ethereum",
+        "project": "midas-rwa",
+        "symbol": "USDC",
+        "tvlUsd": 20017343,
+        "apyPct": 26.1
+      },
+      {
+        "chain": "Ethereum",
+        "project": "concrete",
+        "symbol": "CTFYUSD",
+        "tvlUsd": 10029663,
+        "apyPct": 17.99
+      },
+      {
+        "chain": "zkLighter",
+        "project": "lighter-llp",
+        "symbol": "USDC",
+        "tvlUsd": 118838756,
+        "apyPct": 17.94
+      },
+      {
+        "chain": "BSC",
+        "project": "unitas-usdu",
+        "symbol": "SUSDU",
+        "tvlUsd": 49348543,
+        "apyPct": 16.09
+      },
+      {
+        "chain": "Ethereum",
+        "project": "saturn",
+        "symbol": "SUSDAT",
+        "tvlUsd": 25478720,
+        "apyPct": 14.4
+      }
+    ],
+    "bounties": []
+  }
+}
