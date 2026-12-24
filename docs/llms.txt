@@ -1,16 +1,19 @@
-# Enterprise B2B, FinTech & Security MCP Data Suite (mhrmsg)
+# Open Enterprise Regulatory, B2B, Biotech & Security MCP Suite (mhrmsg)
 
-> Production Model Context Protocol (MCP) data tools for Claude Desktop, Cursor, Windsurf, n8n, Make, and custom AI Agents. Zero-browser structured JSON + LLM Markdown feeds.
+> 10 production Model Context Protocol (MCP) specifications and daily open-data feeds for Claude Desktop, Cursor, Windsurf, Cline, and n8n.
 
 Updated: 2026-12-24
-Web Hub: https://mhrmsg.github.io/b2b-intel-hub/
-Live JSON Feed: https://mhrmsg.github.io/b2b-intel-hub/live-feed.json
+Documentation Hub: https://mhrmsg.github.io/b2b-intel-hub/
+Open-Source Stdio Package: https://github.com/mhrmsg/enterprise-intel-mcp-server
 
-## Production MCP Servers (Connect via https://mcp.apify.com)
-- [SEC EDGAR 8-K Material Events & Form 4 Insider USD Flows](https://apify.com/mhrmsg/sec-edgar-regulatory-insider-mcp) — `mhrmsg/sec-edgar-regulatory-insider-mcp` (FinTech & Quant)
-- [US Federal Contract Awards & Expiring Re-Compete B2B Leads](https://apify.com/mhrmsg/us-federal-contracts-b2b-leads-mcp) — `mhrmsg/us-federal-contracts-b2b-leads-mcp` (GovTech & B2B Sales)
-- [ClinicalTrials.gov Phase 2/3 Catalysts & Direct CRO Contact Emails](https://apify.com/mhrmsg/clinical-trials-biotech-leads-mcp) — `mhrmsg/clinical-trials-biotech-leads-mcp` (Biotech & CRO Outbound)
-- [CISA Exploited Zero-Days (KEV) & FIRST.org EPSS 30d Triage](https://apify.com/mhrmsg/cisa-kev-epss-vuln-triage-mcp) — `mhrmsg/cisa-kev-epss-vuln-triage-mcp` (Cybersecurity & AI SOC)
-- [NIH Funded SBIR Biotech Startups & Lab Direct Budget Leads](https://apify.com/mhrmsg/nih-biotech-sbir-grants-b2b-leads-mcp) — `mhrmsg/nih-biotech-sbir-grants-b2b-leads-mcp` (Life-Science Sales)
-- [B2B Domain Tech-Stack (Shopify/SaaS), Socials & Contact Emails](https://apify.com/mhrmsg/b2b-domain-techstack-contacts-mcp) — `mhrmsg/b2b-domain-techstack-contacts-mcp` (MarTech & Outbound)
-- [DeFi Institutional Stablecoin Yield & 7d Whale TVL Screener](https://apify.com/mhrmsg/defi-yield-tvl-alpha-mcp) — `mhrmsg/defi-yield-tvl-alpha-mcp` (Web3 & Crypto AI)
+## 10 Vertical MCP Specifications
+- [SEC EDGAR 8-K Material Events & Form 4 Insider Ownership MCP](https://mhrmsg.github.io/b2b-intel-hub/tools/sec-edgar-regulatory-insider-mcp.html) — Playground: https://apify.com/mhrmsg/sec-edgar-regulatory-insider-mcp (FinTech & Regulatory)
+- [US Federal Contract Awards & Re-Compete Windows MCP](https://mhrmsg.github.io/b2b-intel-hub/tools/us-federal-contracts-b2b-leads-mcp.html) — Playground: https://apify.com/mhrmsg/us-federal-contracts-b2b-leads-mcp (Public Procurement)
+- [ClinicalTrials.gov v2 Recruiting Studies & Coordinator Metadata MCP](https://mhrmsg.github.io/b2b-intel-hub/tools/clinical-trials-biotech-leads-mcp.html) — Playground: https://apify.com/mhrmsg/clinical-trials-biotech-leads-mcp (Clinical Registries)
+- [CISA Known Exploited Vulnerabilities (KEV) & FIRST.org EPSS MCP](https://mhrmsg.github.io/b2b-intel-hub/tools/cisa-kev-epss-vuln-triage-mcp.html) — Playground: https://apify.com/mhrmsg/cisa-kev-epss-vuln-triage-mcp (Cybersecurity SOC)
+- [NIH RePORTER v2 SBIR Biotech Startups & Research Grants MCP](https://mhrmsg.github.io/b2b-intel-hub/tools/nih-biotech-sbir-grants-b2b-leads-mcp.html) — Playground: https://apify.com/mhrmsg/nih-biotech-sbir-grants-b2b-leads-mcp (Life-Science Research)
+- [Web Domain Tech-Stack Fingerprinter & Contact Metadata MCP](https://mhrmsg.github.io/b2b-intel-hub/tools/b2b-domain-techstack-contacts-mcp.html) — Playground: https://apify.com/mhrmsg/b2b-domain-techstack-contacts-mcp (Web Telemetry)
+- [DeFi Multi-Chain Stablecoin Yield & Protocol TVL Screener MCP](https://mhrmsg.github.io/b2b-intel-hub/tools/defi-yield-tvl-alpha-mcp.html) — Playground: https://apify.com/mhrmsg/defi-yield-tvl-alpha-mcp (DeFi Analytics)
+- [YC & Hacker News Startup Hiring Telemetry & Founder Contacts MCP](https://mhrmsg.github.io/b2b-intel-hub/tools/yc-hn-hiring-founders-b2b-leads-mcp.html) — Playground: https://apify.com/mhrmsg/yc-hn-hiring-founders-b2b-leads-mcp (Startup Ecosystem)
+- [openFDA 510(k) Medical Device Clearances & Enforcement Recalls MCP](https://mhrmsg.github.io/b2b-intel-hub/tools/fda-510k-device-clearances-recalls-mcp.html) — Playground: https://apify.com/mhrmsg/fda-510k-device-clearances-recalls-mcp (MedTech Regulatory)
+- [US Tariffs, BIS Export Controls & Federal Register Rulemaking MCP](https://mhrmsg.github.io/b2b-intel-hub/tools/us-tariffs-export-controls-rulemaking-mcp.html) — Playground: https://apify.com/mhrmsg/us-tariffs-export-controls-rulemaking-mcp (Trade & Compliance)

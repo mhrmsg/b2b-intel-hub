@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ClinicalTrials.gov v2 Recruiting Studies &amp; Coordinator Metadata MCP — Claude, Cursor &amp; n8n Integration Guide</title>
+  <meta name="description" content="Interfaces with the official US NIH ClinicalTrials.gov REST API v2 to retrieve newly recruiting interventional studies, sponsor classifications, primary readout dates, and disclosed study contact points." />
+  <meta name="keywords" content="ClinicalTrials.gov MCP server, biotech Phase 2 Phase 3 readout catalysts, clinical trial study contacts API" />
+  <link rel="canonical" href="https://mhrmsg.github.io/b2b-intel-hub/tools/clinical-trials-biotech-leads-mcp.html" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ClinicalTrials.gov v2 Recruiting Studies & Coordinator Metadata MCP","applicationCategory":"DeveloperApplication","operatingSystem":"Cross-platform (MCP / HTTPS / Node.js)","description":"Interfaces with the official US NIH ClinicalTrials.gov REST API v2 to retrieve newly recruiting interventional studies, sponsor classifications, primary readout dates, and disclosed study contact points.","url":"https://mhrmsg.github.io/b2b-intel-hub/tools/clinical-trials-biotech-leads-mcp.html","softwareRequirements":"Model Context Protocol (Claude Desktop, Cursor, Windsurf, n8n)","author":{"@type":"Person","name":"mhrmsg","url":"https://github.com/mhrmsg"}}</script>
+  <style>
+    :root {
+      --bg: #F4F5F7; --bg-alt: #E7E9EE; --ink: #151514;
+      --ink-secondary: rgba(21,21,20,0.78); --ink-muted: rgba(21,21,20,0.58);
+      --hairline: rgba(15,18,24,0.09); --hairline-strong: rgba(15,18,24,0.18);
+      --accent: #28486E; --accent-soft: rgba(40,72,110,0.16);
+      --font-sans: 'Segoe UI Variable Display', 'Inter', -apple-system, sans-serif;
+      --font-serif: 'Garamond 3 LT Std', 'Cormorant Garamond', 'Georgia', serif;
+      --font-mono: 'Cascadia Mono', 'Fira Code', ui-monospace, monospace;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: var(--font-sans); color: var(--ink); background: var(--bg);
+      background-image: linear-gradient(180deg, rgba(255,255,255,0.45) 0%, var(--bg-alt) 100%);
+      min-height: 100vh; -webkit-font-smoothing: antialiased;
+    }
+    .shell { max-width: 1040px; margin: 0 auto; padding: 0 36px 64px; }
+    header { height: 74px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--hairline); }
+    .back-link { color: var(--ink-muted); text-decoration: none; font-size: 13px; letter-spacing: 0.08em; }
+    .back-link:hover { color: var(--ink); }
+    .cta { background: #151514; color: #FAFBFD; text-decoration: none; padding: 9px 17px; border-radius: 2px; font-size: 13px; letter-spacing: 0.04em; }
+    .hero { padding: 42px 0 32px; border-bottom: 1px solid var(--hairline); }
+    .eyebrow { font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); margin-bottom: 12px; }
+    h1 { font-size: clamp(28px, 2.8vw, 40px); font-weight: 300; line-height: 1.18; margin-bottom: 12px; }
+    .lead { font-size: 16px; line-height: 1.75; color: var(--ink-secondary); max-width: 72ch; }
+    .sec { padding-top: 30px; }
+    h2 { font-size: 19px; font-weight: 400; margin-bottom: 14px; color: var(--ink); }
+    ul { list-style: none; border-top: 1px solid var(--hairline); }
+    li { padding: 14px 0; border-bottom: 1px solid var(--hairline); font-size: 14.5px; line-height: 1.65; color: var(--ink-secondary); }
+    pre { background: rgba(21,21,20,0.038); border-top: 1px solid var(--hairline-strong); border-bottom: 1px solid var(--hairline); padding: 16px; font-family: var(--font-mono); font-size: 12.5px; line-height: 1.6; overflow-x: auto; }
+    .prompt-quote { font-family: var(--font-serif); font-style: italic; font-size: 19px; color: var(--accent); border-left: 2px solid var(--accent); padding-left: 16px; margin-top: 8px; }
+    .links-row { display: flex; gap: 24px; margin-top: 22px; font-size: 13.5px; }
+    .links-row a { color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--accent-soft); }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header>
+      <a class="back-link" href="../index.html">&lt;- ALL 10 MCP DATA SPECIFICATIONS</a>
+      <a class="cta" href="https://apify.com/mhrmsg/clinical-trials-biotech-leads-mcp" target="_blank" rel="noopener">Open Cloud API Playground</a>
+    </header>
+    <section class="hero">
+      <div class="eyebrow">Clinical Registries · MODEL CONTEXT PROTOCOL SPECIFICATION</div>
+      <h1>ClinicalTrials.gov v2 Recruiting Studies &amp; Coordinator Metadata MCP</h1>
+      <p class="lead">Interfaces with the official US NIH ClinicalTrials.gov REST API v2 to retrieve newly recruiting interventional studies, sponsor classifications, primary readout dates, and disclosed study contact points.</p>
+      <div class="links-row">
+        <a href="https://apify.com/mhrmsg/clinical-trials-biotech-leads-mcp" target="_blank" rel="noopener">Hosted Endpoint (mhrmsg/clinical-trials-biotech-leads-mcp)</a>
+        <a href="https://github.com/mhrmsg/enterprise-intel-mcp-server" target="_blank" rel="noopener">Local Stdio CLI Package (npx)</a>
+        <a href="../llms.txt">Machine-Readable /llms.txt</a>
+      </div>
+    </section>
+
+    <section class="sec">
+      <h2>Structured Extraction Capabilities</h2>
+      <ul>
+        <li>Filters clinical studies by therapeutic indication (oncology, GLP-1, CNS, autoimmune), intervention modality, and industry vs academic sponsor.</li>
+        <li>Extracts central and site study coordinator metadata alongside patient enrollment targets.</li>
+        <li>Tracks upcoming Primary Completion Date milestones for biotech catalyst analysis.</li>
+      </ul>
+    </section>
+
+    <section class="sec">
+      <h2>1. Remote Streamable HTTP Config (Claude Desktop / Cursor)</h2>
+      <pre>{
+  "mcpServers": {
+    "clinical-trials-biotech-leads-mcp": {
+      "url": "https://mcp.apify.com?actors=mhrmsg/clinical-trials-biotech-leads-mcp",
+      "headers": {
+        "Authorization": "Bearer &lt;YOUR_APIFY_API_TOKEN&gt;"
+      }
+    }
+  }
+}</pre>
+    </section>
+
+    <section class="sec">
+      <h2>2. Local Zero-Key Preview via npx (Stdio)</h2>
+      <pre>{
+  "mcpServers": {
+    "enterprise-intel": {
+      "command": "npx",
+      "args": ["-y", "github:mhrmsg/enterprise-intel-mcp-server"]
+    }
+  }
+}</pre>
+    </section>
+
+    <section class="sec">
+      <h2>Example Agent Prompt</h2>
+      <blockquote class="prompt-quote">&ldquo;Find newly recruiting oncology clinical trials disclosing central study coordinator contact emails.&rdquo;</blockquote>
+    </section>
+  </div>
+</body>
+</html>

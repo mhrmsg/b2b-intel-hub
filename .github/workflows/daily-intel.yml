@@ -20,7 +20,7 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Generate fresh SEC, GovContracts, CISA/EPSS, DeFi & Bounty feeds
+      - name: Generate 10 vertical SEO pages & fresh daily open-data feeds
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/generate-daily-intel.mjs
@@ -36,3 +36,6 @@ jobs:
             git commit -m "chore(data): automated daily B2B & regulatory intelligence refresh"
             git push
           fi
+
+      - name: Submit all 13 URLs to Bing & ChatGPT Search via IndexNow
+        run: node scripts/ping-indexnow.mjs || true

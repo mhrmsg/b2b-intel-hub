@@ -1,55 +1,76 @@
 {
-  "generatedAt": "2026-12-24T07:34:35.614Z",
+  "generatedAt": "2026-12-24T07:51:28.517Z",
   "date": "2026-12-24",
   "mcpCatalog": [
     {
       "slug": "mhrmsg/sec-edgar-regulatory-insider-mcp",
-      "title": "SEC EDGAR 8-K Material Events & Form 4 Insider USD Flows",
-      "vertical": "FinTech & Quant",
-      "storeUrl": "https://apify.com/mhrmsg/sec-edgar-regulatory-insider-mcp",
-      "unitPrice": "$0.005 - $0.008 / filing"
+      "title": "SEC EDGAR 8-K Material Events & Form 4 Insider Ownership MCP",
+      "vertical": "FinTech & Regulatory",
+      "docUrl": "https://mhrmsg.github.io/b2b-intel-hub/tools/sec-edgar-regulatory-insider-mcp.html",
+      "storeUrl": "https://apify.com/mhrmsg/sec-edgar-regulatory-insider-mcp"
     },
     {
       "slug": "mhrmsg/us-federal-contracts-b2b-leads-mcp",
-      "title": "US Federal Contract Awards & Expiring Re-Compete B2B Leads",
-      "vertical": "GovTech & B2B Sales",
-      "storeUrl": "https://apify.com/mhrmsg/us-federal-contracts-b2b-leads-mcp",
-      "unitPrice": "$0.010 / lead"
+      "title": "US Federal Contract Awards & Re-Compete Windows MCP",
+      "vertical": "Public Procurement",
+      "docUrl": "https://mhrmsg.github.io/b2b-intel-hub/tools/us-federal-contracts-b2b-leads-mcp.html",
+      "storeUrl": "https://apify.com/mhrmsg/us-federal-contracts-b2b-leads-mcp"
     },
     {
       "slug": "mhrmsg/clinical-trials-biotech-leads-mcp",
-      "title": "ClinicalTrials.gov Phase 2/3 Catalysts & Direct CRO Contact Emails",
-      "vertical": "Biotech & CRO Outbound",
-      "storeUrl": "https://apify.com/mhrmsg/clinical-trials-biotech-leads-mcp",
-      "unitPrice": "$0.006 - $0.012 / trial"
+      "title": "ClinicalTrials.gov v2 Recruiting Studies & Coordinator Metadata MCP",
+      "vertical": "Clinical Registries",
+      "docUrl": "https://mhrmsg.github.io/b2b-intel-hub/tools/clinical-trials-biotech-leads-mcp.html",
+      "storeUrl": "https://apify.com/mhrmsg/clinical-trials-biotech-leads-mcp"
     },
     {
       "slug": "mhrmsg/cisa-kev-epss-vuln-triage-mcp",
-      "title": "CISA Exploited Zero-Days (KEV) & FIRST.org EPSS 30d Triage",
-      "vertical": "Cybersecurity & AI SOC",
-      "storeUrl": "https://apify.com/mhrmsg/cisa-kev-epss-vuln-triage-mcp",
-      "unitPrice": "$0.005 / CVE"
+      "title": "CISA Known Exploited Vulnerabilities (KEV) & FIRST.org EPSS MCP",
+      "vertical": "Cybersecurity SOC",
+      "docUrl": "https://mhrmsg.github.io/b2b-intel-hub/tools/cisa-kev-epss-vuln-triage-mcp.html",
+      "storeUrl": "https://apify.com/mhrmsg/cisa-kev-epss-vuln-triage-mcp"
     },
     {
       "slug": "mhrmsg/nih-biotech-sbir-grants-b2b-leads-mcp",
-      "title": "NIH Funded SBIR Biotech Startups & Lab Direct Budget Leads",
-      "vertical": "Life-Science Sales",
-      "storeUrl": "https://apify.com/mhrmsg/nih-biotech-sbir-grants-b2b-leads-mcp",
-      "unitPrice": "$0.010 / funded lab"
+      "title": "NIH RePORTER v2 SBIR Biotech Startups & Research Grants MCP",
+      "vertical": "Life-Science Research",
+      "docUrl": "https://mhrmsg.github.io/b2b-intel-hub/tools/nih-biotech-sbir-grants-b2b-leads-mcp.html",
+      "storeUrl": "https://apify.com/mhrmsg/nih-biotech-sbir-grants-b2b-leads-mcp"
     },
     {
       "slug": "mhrmsg/b2b-domain-techstack-contacts-mcp",
-      "title": "B2B Domain Tech-Stack (Shopify/SaaS), Socials & Contact Emails",
-      "vertical": "MarTech & Outbound",
-      "storeUrl": "https://apify.com/mhrmsg/b2b-domain-techstack-contacts-mcp",
-      "unitPrice": "$0.004 / domain"
+      "title": "Web Domain Tech-Stack Fingerprinter & Contact Metadata MCP",
+      "vertical": "Web Telemetry",
+      "docUrl": "https://mhrmsg.github.io/b2b-intel-hub/tools/b2b-domain-techstack-contacts-mcp.html",
+      "storeUrl": "https://apify.com/mhrmsg/b2b-domain-techstack-contacts-mcp"
     },
     {
       "slug": "mhrmsg/defi-yield-tvl-alpha-mcp",
-      "title": "DeFi Institutional Stablecoin Yield & 7d Whale TVL Screener",
-      "vertical": "Web3 & Crypto AI",
-      "storeUrl": "https://apify.com/mhrmsg/defi-yield-tvl-alpha-mcp",
-      "unitPrice": "$0.005 / pool"
+      "title": "DeFi Multi-Chain Stablecoin Yield & Protocol TVL Screener MCP",
+      "vertical": "DeFi Analytics",
+      "docUrl": "https://mhrmsg.github.io/b2b-intel-hub/tools/defi-yield-tvl-alpha-mcp.html",
+      "storeUrl": "https://apify.com/mhrmsg/defi-yield-tvl-alpha-mcp"
+    },
+    {
+      "slug": "mhrmsg/yc-hn-hiring-founders-b2b-leads-mcp",
+      "title": "YC & Hacker News Startup Hiring Telemetry & Founder Contacts MCP",
+      "vertical": "Startup Ecosystem",
+      "docUrl": "https://mhrmsg.github.io/b2b-intel-hub/tools/yc-hn-hiring-founders-b2b-leads-mcp.html",
+      "storeUrl": "https://apify.com/mhrmsg/yc-hn-hiring-founders-b2b-leads-mcp"
+    },
+    {
+      "slug": "mhrmsg/fda-510k-device-clearances-recalls-mcp",
+      "title": "openFDA 510(k) Medical Device Clearances & Enforcement Recalls MCP",
+      "vertical": "MedTech Regulatory",
+      "docUrl": "https://mhrmsg.github.io/b2b-intel-hub/tools/fda-510k-device-clearances-recalls-mcp.html",
+      "storeUrl": "https://apify.com/mhrmsg/fda-510k-device-clearances-recalls-mcp"
+    },
+    {
+      "slug": "mhrmsg/us-tariffs-export-controls-rulemaking-mcp",
+      "title": "US Tariffs, BIS Export Controls & Federal Register Rulemaking MCP",
+      "vertical": "Trade & Compliance",
+      "docUrl": "https://mhrmsg.github.io/b2b-intel-hub/tools/us-tariffs-export-controls-rulemaking-mcp.html",
+      "storeUrl": "https://apify.com/mhrmsg/us-tariffs-export-controls-rulemaking-mcp"
     }
   ],
   "snapshots": {
@@ -202,7 +223,6 @@
         "tvlUsd": 25478720,
         "apyPct": 14.4
       }
-    ],
-    "bounties": []
+    ]
   }
 }

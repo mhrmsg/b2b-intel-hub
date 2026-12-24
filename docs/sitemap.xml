@@ -10,12 +10,72 @@
     <loc>https://mhrmsg.github.io/b2b-intel-hub/llms.txt</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://mhrmsg.github.io/b2b-intel-hub/live-feed.json</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://mhrmsg.github.io/b2b-intel-hub/tools/sec-edgar-regulatory-insider-mcp.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://mhrmsg.github.io/b2b-intel-hub/tools/us-federal-contracts-b2b-leads-mcp.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://mhrmsg.github.io/b2b-intel-hub/tools/clinical-trials-biotech-leads-mcp.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://mhrmsg.github.io/b2b-intel-hub/tools/cisa-kev-epss-vuln-triage-mcp.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://mhrmsg.github.io/b2b-intel-hub/tools/nih-biotech-sbir-grants-b2b-leads-mcp.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://mhrmsg.github.io/b2b-intel-hub/tools/b2b-domain-techstack-contacts-mcp.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://mhrmsg.github.io/b2b-intel-hub/tools/defi-yield-tvl-alpha-mcp.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://mhrmsg.github.io/b2b-intel-hub/tools/yc-hn-hiring-founders-b2b-leads-mcp.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://mhrmsg.github.io/b2b-intel-hub/tools/fda-510k-device-clearances-recalls-mcp.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://mhrmsg.github.io/b2b-intel-hub/tools/us-tariffs-export-controls-rulemaking-mcp.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
   </url>
 </urlset>
