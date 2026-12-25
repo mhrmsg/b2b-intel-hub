@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T08:26:23.256Z",
-  "date": "2026-12-24",
+  "generatedAt": "2026-12-25T13:37:35.642Z",
+  "date": "2026-12-25",
   "mcpCatalog": [
     {
       "slug": "mhrmsg/sec-edgar-regulatory-insider-mcp",
@@ -82,7 +82,7 @@
         "dateAdded": "2026-12-23",
         "dueDate": "2026-12-26",
         "ransomware": "Unknown",
-        "epssPct": 0.46
+        "epssPct": 0.87
       },
       {
         "cveId": "CVE-2026-156441",
@@ -91,7 +91,7 @@
         "dateAdded": "2026-12-23",
         "dueDate": "2026-12-26",
         "ransomware": "Unknown",
-        "epssPct": 0.82
+        "epssPct": 1.4
       },
       {
         "cveId": "CVE-2026-125615",
@@ -100,7 +100,7 @@
         "dateAdded": "2026-12-23",
         "dueDate": "2026-12-26",
         "ransomware": "Unknown",
-        "epssPct": 26.41
+        "epssPct": 74.63
       },
       {
         "cveId": "CVE-2026-144980",
@@ -109,7 +109,7 @@
         "dateAdded": "2026-12-23",
         "dueDate": "2026-12-26",
         "ransomware": "Unknown",
-        "epssPct": 0.76
+        "epssPct": 1.17
       },
       {
         "cveId": "CVE-2026-138442",
@@ -183,45 +183,45 @@
     "defiPools": [
       {
         "chain": "Ethereum",
-        "project": "sky-lending",
-        "symbol": "STUSDS",
-        "tvlUsd": 107282363,
-        "apyPct": 26.32
-      },
-      {
-        "chain": "Ethereum",
         "project": "midas-rwa",
         "symbol": "USDC",
         "tvlUsd": 20017343,
         "apyPct": 26.1
       },
       {
+        "chain": "Arbitrum",
+        "project": "morpho-blue",
+        "symbol": "SARGT",
+        "tvlUsd": 10834210,
+        "apyPct": 25.5
+      },
+      {
+        "chain": "Ethereum",
+        "project": "sky-lending",
+        "symbol": "STUSDS",
+        "tvlUsd": 106989860,
+        "apyPct": 18.38
+      },
+      {
         "chain": "Ethereum",
         "project": "concrete",
         "symbol": "CTFYUSD",
-        "tvlUsd": 10029813,
+        "tvlUsd": 10029019,
         "apyPct": 17.99
       },
       {
         "chain": "zkLighter",
         "project": "lighter-llp",
         "symbol": "USDC",
-        "tvlUsd": 118840127,
-        "apyPct": 17.94
+        "tvlUsd": 120036184,
+        "apyPct": 17.63
       },
       {
         "chain": "BSC",
         "project": "unitas-usdu",
         "symbol": "SUSDU",
-        "tvlUsd": 49468279,
-        "apyPct": 16.05
-      },
-      {
-        "chain": "Ethereum",
-        "project": "saturn",
-        "symbol": "SUSDAT",
-        "tvlUsd": 25481781,
-        "apyPct": 14.4
+        "tvlUsd": 49967595,
+        "apyPct": 16.14
       }
     ]
   }

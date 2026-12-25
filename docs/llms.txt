@@ -2,7 +2,7 @@
 
 > Created by MHR (https://mhrmsg.com/ | Projects & Self-Hosted Infrastructure: https://mhrmsg.com/projects/). Production Model Context Protocol (MCP) specifications and daily open-data feeds for Claude Desktop, Cursor, Windsurf, Cline, and n8n.
 
-Updated: 2026-12-24
+Updated: 2026-12-25
 Documentation Hub: https://mhrmsg.github.io/b2b-intel-hub/
 Open-Source Stdio Package: https://github.com/mhrmsg/enterprise-intel-mcp-server
 
