@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T13:37:35.642Z",
-  "date": "2026-12-25",
+  "generatedAt": "2026-12-26T12:55:06.792Z",
+  "date": "2026-12-26",
   "mcpCatalog": [
     {
       "slug": "mhrmsg/sec-edgar-regulatory-insider-mcp",
@@ -82,7 +82,7 @@
         "dateAdded": "2026-12-23",
         "dueDate": "2026-12-26",
         "ransomware": "Unknown",
-        "epssPct": 0.87
+        "epssPct": 1.14
       },
       {
         "cveId": "CVE-2026-156441",
@@ -91,7 +91,7 @@
         "dateAdded": "2026-12-23",
         "dueDate": "2026-12-26",
         "ransomware": "Unknown",
-        "epssPct": 1.4
+        "epssPct": 1.62
       },
       {
         "cveId": "CVE-2026-125615",
@@ -100,7 +100,7 @@
         "dateAdded": "2026-12-23",
         "dueDate": "2026-12-26",
         "ransomware": "Unknown",
-        "epssPct": 74.63
+        "epssPct": 82.46
       },
       {
         "cveId": "CVE-2026-144980",
@@ -109,7 +109,7 @@
         "dateAdded": "2026-12-23",
         "dueDate": "2026-12-26",
         "ransomware": "Unknown",
-        "epssPct": 1.17
+        "epssPct": 1.3
       },
       {
         "cveId": "CVE-2026-138442",
@@ -118,7 +118,7 @@
         "dateAdded": "2026-12-22",
         "dueDate": "2026-12-25",
         "ransomware": "Unknown",
-        "epssPct": 2.84
+        "epssPct": 3.13
       },
       {
         "cveId": "CVE-2026-145459",
@@ -127,7 +127,7 @@
         "dateAdded": "2026-12-22",
         "dueDate": "2026-12-25",
         "ransomware": "Unknown",
-        "epssPct": 0.57
+        "epssPct": 1.84
       }
     ],
     "govContracts": [
@@ -146,14 +146,6 @@
         "amountUsd": 95153756.65,
         "endDate": "2027-01-22",
         "scope": "THE NNSA OCIO IS IN NEED OF IT OPERATIONS TO INCLUDE: SERVICE OPERATIONS AND MANAGEMENT SERVICES, PATCH MANAGEMENT, HOSTING AND CLOUD SERVIC"
-      },
-      {
-        "awardId": "89303024FIM000144",
-        "recipient": "ACCENTURE FEDERAL SERVICES LLC",
-        "agency": "Department of Energy",
-        "amountUsd": 92257091.25,
-        "endDate": "2026-12-28",
-        "scope": "CBOSS BPA TASK ORDER FOR IM-30 CYBERSECURITY STRATEGY, POLICY, OPERATIONS, ENGINEERING, AND PROGRAM MANAGEMENT FOR THE U.S. DEPARTMENT OF EN"
       },
       {
         "awardId": "47QFCA26F0024",
@@ -178,6 +170,14 @@
         "amountUsd": 59694523,
         "endDate": "2027-07-27",
         "scope": "THIS AWARD IS IN SUPPORT OF THE CHIEF DATA ARTIFICIAL INTELLIGENCE OFFICE CDAO WAR DATA PLATFORM WDP CORE INTEGRATION CI"
+      },
+      {
+        "awardId": "89243325FFE400652",
+        "recipient": "MAXIMUS FEDERAL SERVICES, INC.",
+        "agency": "Department of Energy",
+        "amountUsd": 48795357.76,
+        "endDate": "2028-04-30",
+        "scope": "INFORMATION TECHNOLOGY SUPPORT SERVICES 2 (ITSS2): THE PURPOSE OF THE ITSS2 CONTRACT IS TO PROVIDE SUPPORT FOR IT OPERATION AND MAINTENANCE "
       }
     ],
     "defiPools": [
@@ -192,36 +192,36 @@
         "chain": "Arbitrum",
         "project": "morpho-blue",
         "symbol": "SARGT",
-        "tvlUsd": 10834210,
+        "tvlUsd": 10797050,
         "apyPct": 25.5
-      },
-      {
-        "chain": "Ethereum",
-        "project": "sky-lending",
-        "symbol": "STUSDS",
-        "tvlUsd": 106989860,
-        "apyPct": 18.38
       },
       {
         "chain": "Ethereum",
         "project": "concrete",
         "symbol": "CTFYUSD",
-        "tvlUsd": 10029019,
+        "tvlUsd": 10030268,
         "apyPct": 17.99
       },
       {
         "chain": "zkLighter",
         "project": "lighter-llp",
         "symbol": "USDC",
-        "tvlUsd": 120036184,
-        "apyPct": 17.63
+        "tvlUsd": 120917972,
+        "apyPct": 17.26
       },
       {
         "chain": "BSC",
         "project": "unitas-usdu",
         "symbol": "SUSDU",
-        "tvlUsd": 49967595,
-        "apyPct": 16.14
+        "tvlUsd": 50394040,
+        "apyPct": 16.15
+      },
+      {
+        "chain": "Ethereum",
+        "project": "sky-lending",
+        "symbol": "STUSDS",
+        "tvlUsd": 107257631,
+        "apyPct": 15.79
       }
     ]
   }
