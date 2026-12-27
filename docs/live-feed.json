@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T12:55:06.792Z",
-  "date": "2026-12-26",
+  "generatedAt": "2026-12-27T13:05:29.495Z",
+  "date": "2026-12-27",
   "mcpCatalog": [
     {
       "slug": "mhrmsg/sec-edgar-regulatory-insider-mcp",
@@ -118,7 +118,7 @@
         "dateAdded": "2026-12-22",
         "dueDate": "2026-12-25",
         "ransomware": "Unknown",
-        "epssPct": 3.13
+        "epssPct": 3.33
       },
       {
         "cveId": "CVE-2026-145459",
@@ -192,36 +192,36 @@
         "chain": "Arbitrum",
         "project": "morpho-blue",
         "symbol": "SARGT",
-        "tvlUsd": 10797050,
+        "tvlUsd": 10661830,
         "apyPct": 25.5
       },
       {
         "chain": "Ethereum",
         "project": "concrete",
         "symbol": "CTFYUSD",
-        "tvlUsd": 10030268,
+        "tvlUsd": 10029819,
         "apyPct": 17.99
       },
       {
         "chain": "zkLighter",
         "project": "lighter-llp",
         "symbol": "USDC",
-        "tvlUsd": 120917972,
-        "apyPct": 17.26
+        "tvlUsd": 121124553,
+        "apyPct": 16.83
       },
       {
         "chain": "BSC",
         "project": "unitas-usdu",
         "symbol": "SUSDU",
-        "tvlUsd": 50394040,
+        "tvlUsd": 50699230,
         "apyPct": 16.15
       },
       {
         "chain": "Ethereum",
         "project": "sky-lending",
         "symbol": "STUSDS",
-        "tvlUsd": 107257631,
-        "apyPct": 15.79
+        "tvlUsd": 107068307,
+        "apyPct": 14.85
       }
     ]
   }
