@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T13:05:29.495Z",
-  "date": "2026-12-27",
+  "generatedAt": "2026-12-28T16:28:37.340Z",
+  "date": "2026-12-28",
   "mcpCatalog": [
     {
       "slug": "mhrmsg/sec-edgar-regulatory-insider-mcp",
@@ -82,7 +82,7 @@
         "dateAdded": "2026-12-23",
         "dueDate": "2026-12-26",
         "ransomware": "Unknown",
-        "epssPct": 1.14
+        "epssPct": 2.17
       },
       {
         "cveId": "CVE-2026-156441",
@@ -91,7 +91,7 @@
         "dateAdded": "2026-12-23",
         "dueDate": "2026-12-26",
         "ransomware": "Unknown",
-        "epssPct": 1.62
+        "epssPct": 3.03
       },
       {
         "cveId": "CVE-2026-125615",
@@ -182,46 +182,46 @@
     ],
     "defiPools": [
       {
-        "chain": "Ethereum",
-        "project": "midas-rwa",
-        "symbol": "USDC",
-        "tvlUsd": 20017343,
-        "apyPct": 26.1
-      },
-      {
         "chain": "Arbitrum",
         "project": "morpho-blue",
         "symbol": "SARGT",
-        "tvlUsd": 10661830,
+        "tvlUsd": 10606351,
         "apyPct": 25.5
       },
       {
         "chain": "Ethereum",
         "project": "concrete",
         "symbol": "CTFYUSD",
-        "tvlUsd": 10029819,
+        "tvlUsd": 10028444,
         "apyPct": 17.99
+      },
+      {
+        "chain": "Ethereum",
+        "project": "midas-rwa",
+        "symbol": "USDC",
+        "tvlUsd": 20126754,
+        "apyPct": 17.63
       },
       {
         "chain": "zkLighter",
         "project": "lighter-llp",
         "symbol": "USDC",
-        "tvlUsd": 121124553,
-        "apyPct": 16.83
+        "tvlUsd": 119075606,
+        "apyPct": 16.74
       },
       {
         "chain": "BSC",
         "project": "unitas-usdu",
         "symbol": "SUSDU",
-        "tvlUsd": 50699230,
-        "apyPct": 16.15
+        "tvlUsd": 51074868,
+        "apyPct": 16.1
       },
       {
         "chain": "Ethereum",
         "project": "sky-lending",
         "symbol": "STUSDS",
-        "tvlUsd": 107068307,
-        "apyPct": 14.85
+        "tvlUsd": 107208595,
+        "apyPct": 13.81
       }
     ]
   }
