@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T14:56:08.244Z",
-  "date": "2026-12-29",
+  "generatedAt": "2026-12-30T14:12:16.305Z",
+  "date": "2026-12-30",
   "mcpCatalog": [
     {
       "slug": "mhrmsg/sec-edgar-regulatory-insider-mcp",
@@ -76,6 +76,42 @@
   "snapshots": {
     "cisa": [
       {
+        "cveId": "CVE-2026-161211",
+        "vendor": "Validator",
+        "product": "Nu.Validator",
+        "dateAdded": "2026-12-29",
+        "dueDate": "2027-01-01",
+        "ransomware": "Unknown",
+        "epssPct": 2.96
+      },
+      {
+        "cveId": "CVE-2026-52728",
+        "vendor": "pluginsGLPI",
+        "product": "GenericObject",
+        "dateAdded": "2026-12-29",
+        "dueDate": "2027-01-01",
+        "ransomware": "Unknown",
+        "epssPct": 0.69
+      },
+      {
+        "cveId": "CVE-2020-15175",
+        "vendor": "GLPI Project / Teclib",
+        "product": "GLPI",
+        "dateAdded": "2026-12-29",
+        "dueDate": "2027-01-01",
+        "ransomware": "Unknown",
+        "epssPct": 69.86
+      },
+      {
+        "cveId": "CVE-2026-149358",
+        "vendor": "CAREL",
+        "product": "boss Supervisors",
+        "dateAdded": "2026-12-29",
+        "dueDate": "2027-01-01",
+        "ransomware": "Unknown",
+        "epssPct": 0
+      },
+      {
         "cveId": "CVE-2026-152654",
         "vendor": "SonicWall",
         "product": "SMA1000 Appliances",
@@ -92,42 +128,6 @@
         "dueDate": "2026-12-31",
         "ransomware": "Unknown",
         "epssPct": 8.81
-      },
-      {
-        "cveId": "CVE-2026-155261",
-        "vendor": "Rocket Software",
-        "product": "Rocket Terminal Emulator",
-        "dateAdded": "2026-12-28",
-        "dueDate": "2026-12-31",
-        "ransomware": "Unknown",
-        "epssPct": 1.4
-      },
-      {
-        "cveId": "CVE-2026-156442",
-        "vendor": "Quantum",
-        "product": "CatDV",
-        "dateAdded": "2026-12-23",
-        "dueDate": "2026-12-26",
-        "ransomware": "Unknown",
-        "epssPct": 2.17
-      },
-      {
-        "cveId": "CVE-2026-156441",
-        "vendor": "Quantum",
-        "product": "CatDV",
-        "dateAdded": "2026-12-23",
-        "dueDate": "2026-12-26",
-        "ransomware": "Unknown",
-        "epssPct": 3.03
-      },
-      {
-        "cveId": "CVE-2026-125615",
-        "vendor": "Six Apart",
-        "product": "Movable Type",
-        "dateAdded": "2026-12-23",
-        "dueDate": "2026-12-26",
-        "ransomware": "Unknown",
-        "epssPct": 82.46
       }
     ],
     "govContracts": [
@@ -185,14 +185,14 @@
         "chain": "Arbitrum",
         "project": "morpho-blue",
         "symbol": "SARGT",
-        "tvlUsd": 10576446,
+        "tvlUsd": 11198561,
         "apyPct": 25.5
       },
       {
         "chain": "Ethereum",
         "project": "concrete",
         "symbol": "CTFYUSD",
-        "tvlUsd": 10029615,
+        "tvlUsd": 10030118,
         "apyPct": 17.99
       },
       {
@@ -206,22 +206,22 @@
         "chain": "zkLighter",
         "project": "lighter-llp",
         "symbol": "USDC",
-        "tvlUsd": 118256918,
-        "apyPct": 16.91
+        "tvlUsd": 119034241,
+        "apyPct": 16.83
       },
       {
         "chain": "BSC",
         "project": "unitas-usdu",
         "symbol": "SUSDU",
-        "tvlUsd": 53190485,
-        "apyPct": 15.5
+        "tvlUsd": 53212152,
+        "apyPct": 16.17
       },
       {
         "chain": "Ethereum",
         "project": "axis",
         "symbol": "SUSDX",
-        "tvlUsd": 34806860,
-        "apyPct": 13.41
+        "tvlUsd": 34816077,
+        "apyPct": 13.92
       }
     ]
   }
