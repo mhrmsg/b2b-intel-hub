@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T14:12:16.305Z",
-  "date": "2026-12-30",
+  "generatedAt": "2026-12-31T14:24:28.357Z",
+  "date": "2026-12-31",
   "mcpCatalog": [
     {
       "slug": "mhrmsg/sec-edgar-regulatory-insider-mcp",
@@ -76,58 +76,58 @@
   "snapshots": {
     "cisa": [
       {
-        "cveId": "CVE-2026-161211",
-        "vendor": "Validator",
-        "product": "Nu.Validator",
-        "dateAdded": "2026-12-29",
-        "dueDate": "2027-01-01",
+        "cveId": "CVE-2026-107105",
+        "vendor": "Trellix",
+        "product": "Trellix HX Console",
+        "dateAdded": "2026-12-30",
+        "dueDate": "2027-01-02",
         "ransomware": "Unknown",
-        "epssPct": 2.96
+        "epssPct": 0.8
       },
       {
-        "cveId": "CVE-2026-52728",
-        "vendor": "pluginsGLPI",
-        "product": "GenericObject",
-        "dateAdded": "2026-12-29",
-        "dueDate": "2027-01-01",
+        "cveId": "CVE-2026-149566",
+        "vendor": "Broadcom",
+        "product": "VMware vCenter",
+        "dateAdded": "2026-12-30",
+        "dueDate": "2027-01-02",
         "ransomware": "Unknown",
-        "epssPct": 0.69
+        "epssPct": 1.26
       },
       {
-        "cveId": "CVE-2020-15175",
-        "vendor": "GLPI Project / Teclib",
-        "product": "GLPI",
-        "dateAdded": "2026-12-29",
-        "dueDate": "2027-01-01",
+        "cveId": "CVE-2026-13403",
+        "vendor": "Trellix",
+        "product": "Trellix HX Console",
+        "dateAdded": "2026-12-30",
+        "dueDate": "2027-01-02",
         "ransomware": "Unknown",
-        "epssPct": 69.86
+        "epssPct": 0.68
       },
       {
-        "cveId": "CVE-2026-149358",
-        "vendor": "CAREL",
-        "product": "boss Supervisors",
-        "dateAdded": "2026-12-29",
-        "dueDate": "2027-01-01",
+        "cveId": "CVE-2026-107101",
+        "vendor": "Trellix",
+        "product": "Trellix HX Console",
+        "dateAdded": "2026-12-30",
+        "dueDate": "2027-01-02",
         "ransomware": "Unknown",
-        "epssPct": 0
+        "epssPct": 0.81
       },
       {
-        "cveId": "CVE-2026-152654",
-        "vendor": "SonicWall",
-        "product": "SMA1000 Appliances",
-        "dateAdded": "2026-12-28",
-        "dueDate": "2026-12-31",
+        "cveId": "CVE-2026-94182",
+        "vendor": "PaperCut",
+        "product": "PaperCut NG/MF",
+        "dateAdded": "2026-12-30",
+        "dueDate": "2027-01-02",
         "ransomware": "Unknown",
-        "epssPct": 2.67
+        "epssPct": 0.76
       },
       {
-        "cveId": "CVE-2026-139968",
-        "vendor": "Six Apart",
-        "product": "Movable Type",
-        "dateAdded": "2026-12-28",
-        "dueDate": "2026-12-31",
+        "cveId": "CVE-2026-160616",
+        "vendor": "PaperCut",
+        "product": "PaperCut NG/MF",
+        "dateAdded": "2026-12-30",
+        "dueDate": "2027-01-13",
         "ransomware": "Unknown",
-        "epssPct": 8.81
+        "epssPct": 0.54
       }
     ],
     "govContracts": [
@@ -138,6 +138,14 @@
         "amountUsd": 104626598.48,
         "endDate": "2029-09-24",
         "scope": "CYBERSECURITY TRANSFORMATION PROGRAM"
+      },
+      {
+        "awardId": "75FCMC24F0049",
+        "recipient": "IRON VINE SECURITY LLC",
+        "agency": "Department of Health and Human Services",
+        "amountUsd": 102314636.85,
+        "endDate": "2027-03-14",
+        "scope": "CMS CYBERSECURITY INTEGRATION CENTER OPERATIONS (CCICOPS)"
       },
       {
         "awardId": "89233125FNA000176",
@@ -170,14 +178,6 @@
         "amountUsd": 59694523,
         "endDate": "2027-07-27",
         "scope": "THIS AWARD IS IN SUPPORT OF THE CHIEF DATA ARTIFICIAL INTELLIGENCE OFFICE CDAO WAR DATA PLATFORM WDP CORE INTEGRATION CI"
-      },
-      {
-        "awardId": "89243325FFE400652",
-        "recipient": "MAXIMUS FEDERAL SERVICES, INC.",
-        "agency": "Department of Energy",
-        "amountUsd": 48795357.76,
-        "endDate": "2028-04-30",
-        "scope": "INFORMATION TECHNOLOGY SUPPORT SERVICES 2 (ITSS2): THE PURPOSE OF THE ITSS2 CONTRACT IS TO PROVIDE SUPPORT FOR IT OPERATION AND MAINTENANCE "
       }
     ],
     "defiPools": [
@@ -185,43 +185,43 @@
         "chain": "Arbitrum",
         "project": "morpho-blue",
         "symbol": "SARGT",
-        "tvlUsd": 11198561,
+        "tvlUsd": 11799707,
         "apyPct": 25.5
-      },
-      {
-        "chain": "Ethereum",
-        "project": "concrete",
-        "symbol": "CTFYUSD",
-        "tvlUsd": 10030118,
-        "apyPct": 17.99
       },
       {
         "chain": "Ethereum",
         "project": "midas-rwa",
         "symbol": "USDC",
-        "tvlUsd": 20126754,
+        "tvlUsd": 20263898,
         "apyPct": 17.63
       },
       {
         "chain": "zkLighter",
         "project": "lighter-llp",
         "symbol": "USDC",
-        "tvlUsd": 119034241,
-        "apyPct": 16.83
+        "tvlUsd": 119850297,
+        "apyPct": 16.88
       },
       {
         "chain": "BSC",
         "project": "unitas-usdu",
         "symbol": "SUSDU",
-        "tvlUsd": 53212152,
+        "tvlUsd": 53503132,
         "apyPct": 16.17
+      },
+      {
+        "chain": "Ethereum",
+        "project": "saturn",
+        "symbol": "SUSDAT",
+        "tvlUsd": 23536043,
+        "apyPct": 14.57
       },
       {
         "chain": "Ethereum",
         "project": "axis",
         "symbol": "SUSDX",
-        "tvlUsd": 34816077,
-        "apyPct": 13.92
+        "tvlUsd": 34829601,
+        "apyPct": 14.07
       }
     ]
   }
