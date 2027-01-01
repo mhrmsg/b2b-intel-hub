@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T14:24:28.357Z",
-  "date": "2026-12-31",
+  "generatedAt": "2027-01-01T14:52:55.803Z",
+  "date": "2027-01-01",
   "mcpCatalog": [
     {
       "slug": "mhrmsg/sec-edgar-regulatory-insider-mcp",
@@ -76,13 +76,22 @@
   "snapshots": {
     "cisa": [
       {
+        "cveId": "CVE-2026-160777",
+        "vendor": "Halo Service Solutions",
+        "product": "HaloPSA",
+        "dateAdded": "2026-12-31",
+        "dueDate": "2027-01-03",
+        "ransomware": "Unknown",
+        "epssPct": 8.55
+      },
+      {
         "cveId": "CVE-2026-107105",
         "vendor": "Trellix",
         "product": "Trellix HX Console",
         "dateAdded": "2026-12-30",
         "dueDate": "2027-01-02",
         "ransomware": "Unknown",
-        "epssPct": 0.8
+        "epssPct": 1.4
       },
       {
         "cveId": "CVE-2026-149566",
@@ -91,7 +100,7 @@
         "dateAdded": "2026-12-30",
         "dueDate": "2027-01-02",
         "ransomware": "Unknown",
-        "epssPct": 1.26
+        "epssPct": 4.53
       },
       {
         "cveId": "CVE-2026-13403",
@@ -100,7 +109,7 @@
         "dateAdded": "2026-12-30",
         "dueDate": "2027-01-02",
         "ransomware": "Unknown",
-        "epssPct": 0.68
+        "epssPct": 3.17
       },
       {
         "cveId": "CVE-2026-107101",
@@ -109,7 +118,7 @@
         "dateAdded": "2026-12-30",
         "dueDate": "2027-01-02",
         "ransomware": "Unknown",
-        "epssPct": 0.81
+        "epssPct": 1.35
       },
       {
         "cveId": "CVE-2026-94182",
@@ -118,16 +127,7 @@
         "dateAdded": "2026-12-30",
         "dueDate": "2027-01-02",
         "ransomware": "Unknown",
-        "epssPct": 0.76
-      },
-      {
-        "cveId": "CVE-2026-160616",
-        "vendor": "PaperCut",
-        "product": "PaperCut NG/MF",
-        "dateAdded": "2026-12-30",
-        "dueDate": "2027-01-13",
-        "ransomware": "Unknown",
-        "epssPct": 0.54
+        "epssPct": 1.69
       }
     ],
     "govContracts": [
@@ -185,7 +185,7 @@
         "chain": "Arbitrum",
         "project": "morpho-blue",
         "symbol": "SARGT",
-        "tvlUsd": 11799707,
+        "tvlUsd": 11737424,
         "apyPct": 25.5
       },
       {
@@ -199,29 +199,29 @@
         "chain": "zkLighter",
         "project": "lighter-llp",
         "symbol": "USDC",
-        "tvlUsd": 119850297,
-        "apyPct": 16.88
+        "tvlUsd": 119496502,
+        "apyPct": 16.9
       },
       {
         "chain": "BSC",
         "project": "unitas-usdu",
         "symbol": "SUSDU",
-        "tvlUsd": 53503132,
-        "apyPct": 16.17
+        "tvlUsd": 53702481,
+        "apyPct": 16.1
       },
       {
         "chain": "Ethereum",
         "project": "saturn",
         "symbol": "SUSDAT",
-        "tvlUsd": 23536043,
-        "apyPct": 14.57
+        "tvlUsd": 20902336,
+        "apyPct": 14.62
       },
       {
         "chain": "Ethereum",
         "project": "axis",
         "symbol": "SUSDX",
-        "tvlUsd": 34829601,
-        "apyPct": 14.07
+        "tvlUsd": 34908504,
+        "apyPct": 14.06
       }
     ]
   }
