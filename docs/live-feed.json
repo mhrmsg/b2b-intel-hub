@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T14:52:55.803Z",
-  "date": "2027-01-01",
+  "generatedAt": "2027-01-02T13:34:38.859Z",
+  "date": "2027-01-02",
   "mcpCatalog": [
     {
       "slug": "mhrmsg/sec-edgar-regulatory-insider-mcp",
@@ -182,10 +182,17 @@
     ],
     "defiPools": [
       {
+        "chain": "BSC",
+        "project": "unitas-usdu",
+        "symbol": "SUSDU",
+        "tvlUsd": 55103402,
+        "apyPct": 54.53
+      },
+      {
         "chain": "Arbitrum",
         "project": "morpho-blue",
         "symbol": "SARGT",
-        "tvlUsd": 11737424,
+        "tvlUsd": 11864234,
         "apyPct": 25.5
       },
       {
@@ -199,29 +206,22 @@
         "chain": "zkLighter",
         "project": "lighter-llp",
         "symbol": "USDC",
-        "tvlUsd": 119496502,
-        "apyPct": 16.9
-      },
-      {
-        "chain": "BSC",
-        "project": "unitas-usdu",
-        "symbol": "SUSDU",
-        "tvlUsd": 53702481,
-        "apyPct": 16.1
+        "tvlUsd": 118976256,
+        "apyPct": 16.67
       },
       {
         "chain": "Ethereum",
         "project": "saturn",
         "symbol": "SUSDAT",
-        "tvlUsd": 20902336,
-        "apyPct": 14.62
+        "tvlUsd": 20909694,
+        "apyPct": 14.58
       },
       {
         "chain": "Ethereum",
         "project": "axis",
         "symbol": "SUSDX",
-        "tvlUsd": 34908504,
-        "apyPct": 14.06
+        "tvlUsd": 35153141,
+        "apyPct": 14.01
       }
     ]
   }
